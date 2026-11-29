@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runtuh — physics sandbox</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #22303c; color: #eef3f6; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  #wrap { max-width: 1280px; margin: 0 auto; padding: 10px 12px 16px; }
+  h1 { font-size: 22px; margin: 2px 0 8px; }
+  h1 span { color: #ffc93c; font-size: 16px; font-weight: 400; }
+  .bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+  .group { display: flex; gap: 4px; flex-wrap: wrap; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 4px; }
+  button { font: inherit; font-size: 13px; color: #eef3f6; background: #33465a; border: 1px solid rgba(255,255,255,0.18); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+  button:hover { background: #41586f; }
+  button:disabled { opacity: 0.45; cursor: default; }
+  button.active { background: #ffc93c; color: #22303c; border-color: #ffc93c; font-weight: 700; }
+  button.action { background: #e4572e; border-color: #e4572e; font-weight: 700; }
+  button.action:hover { background: #ef6a41; }
+  #hud { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; margin: 8px 0; font-size: 14px; }
+  #hud-msg { color: #ffd97a; }
+  #hud-score { font-weight: 700; }
+  canvas { display: block; width: 100%; height: auto; background: #7ec8f7; border-radius: 12px; border: 1px solid rgba(255,255,255,0.2); touch-action: none; cursor: crosshair; }
+  .help { font-size: 12.5px; color: #b9c8d4; margin-top: 8px; line-height: 1.5; }
+  .help b { color: #eef3f6; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>RUNTUH <span>— sandbox fisika: bangun, lalu robohkan</span></h1>
+  <div class="bar">
+    <div class="group" id="tools">
+      <button data-tool="beam" class="active">Balok <small>1</small></button>
+      <button data-tool="block">Kotak <small>2</small></button>
+      <button data-tool="wheel">Roda <small>3</small></button>
+      <button data-tool="rope">Tali <small>4</small></button>
+      <button data-tool="spring">Pegas <small>5</small></button>
+      <button data-tool="ball">Bola <small>6</small></button>
+      <button data-tool="bomb">Bom <small>7</small></button>
+      <button data-tool="eraser">Hapus <small>E</small></button>
+    </div>
+    <div class="group" id="materials">
+      <button data-material="wood" class="active">Kayu <small>Q</small></button>
+      <button data-material="steel">Baja <small>Q</small></button>
+    </div>
+    <div class="group">
+      <button id="btn-snap" class="active">Grid <small>G</small></button>
+      <button id="btn-play">Jeda <small>Spasi</small></button>
+      <button id="btn-gravity">Balik Gravitasi <small>F</small></button>
+      <button id="btn-clear">Bersihkan <small>C</small></button>
+      <button id="btn-sound" class="active">Suara <small>M</small></button>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="group" id="modes">
+      <button data-mode="free" class="active">Bebas</button>
+      <button data-mode="bridge">Tantangan: Jembatan</button>
+      <button data-mode="catapult">Tantangan: Katapel</button>
+      <button data-mode="tower">Tantangan: Menara</button>
+    </div>
+    <button id="btn-action" class="action">Mulai</button>
+    <button id="btn-retry">Ulangi Tantangan</button>
+  </div>
+  <div id="hud">
+    <span id="hud-mode">Mode: Bebas</span>
+    <span id="hud-score">Skor: 0</span>
+    <span id="hud-msg"></span>
+  </div>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p class="help"><b>Cara main:</b> pilih alat di toolbar, lalu seret di kanvas untuk menaruh balok, tali, atau pegas — klik sekali untuk kotak, roda, bola, dan bom. <b>Kayu</b> lentur tapi gampang patah, <b>baja</b> kaku tapi putus lebih cepat saat tegang (perhatikan pijar merah pada balok yang hampir putus). Putar dengan roda mouse, <b>Spasi</b> jeda/lanjut, <b>F</b> balik gravitasi, <b>C</b> bersihkan, <b>E</b> hapus. Bom meledak setelah 4 detik atau saat menghantam keras. Tiga tantangan menunggu: seberangi jurang dengan jembatan, lempar bola ke lingkaran target dengan katapel, dan bangun menara setinggi mungkin.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
