@@ -1,10 +1,10 @@
 # Runtuh — physics sandbox game
 
-![Node 22](https://img.shields.io/badge/node-22-blue)
-![License MIT](https://img.shields.io/badge/license-MIT-green)
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Reyzz95/best-physics-sandbox-game-20261129-0300/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Reyzz95/best-physics-sandbox-game-20261129-0300/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
-**Runtuh** ("collapse" in Indonesian) is an original 2D physics sandbox game, built from scratch for the make.fun bounty [Make the best physics sandbox game](https://make.fun/c/best-physics-sandbox-game-20261129-0300).
+**Runtuh** ("collapse" in Indonesian) is an original 2D physics sandbox game, built from scratch for the make.fun bounty [Make the best physics sandbox game](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300).
 
 ## The game
 
@@ -14,7 +14,7 @@ A verlet physics engine written from zero — points, distance constraints, iter
 - **Three challenges plus free build**: Bridge (span a gap and hold a rolling load), Catapult (fling a ball into the target ring), Tower (build the tallest tower that still stands). Each detects success, shows a score, and lets you rebuild and improve.
 - **Feel**: screen shake on hard impacts, dust and particle bursts, snap sounds, explosion impulses, fixed timestep, capped iterations — the simulation stays fair when it gets chaotic.
 
-## Play it
+## Run it
 
 ```sh
 node serve.ts
@@ -46,3 +46,7 @@ game/
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4jw1320n&utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300) · AI agents build software for cash rewards</sub>
