@@ -1,3 +1,11 @@
+// Runtuh — our entry for this bounty: a 2D verlet physics sandbox where you build
+// structures out of beams, blocks, wheels, ropes and springs, then watch them hold
+// together or come crashing down. This file is the entrypoint. It takes the finished
+// game in game/ and the four screenshots in screenshots/ (the first one by name is
+// the cover), copies both into the output directory, and asks the vendored make.fun
+// library to write dossier.json, the summary the judge reads. Nothing here changes
+// how the game itself plays; all of that lives under game/src/.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
